@@ -1,5 +1,7 @@
 # Parking Reservation System
 
+This guide will help you set up and run both the backend and frontend components of the Parking Reservation System.
+
 ## Prerequisites
 
 -   [Node.js](https://nodejs.org/) (v14 or later)
